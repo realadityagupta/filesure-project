@@ -1,0 +1,85 @@
+{
+  "how_to_use": "Each entry is one decision. Edit, remove or reorder entries, then run: python3 build.py. Order sets the note numbers. 'years' puts a note in the timeline; 'chart_years' also puts it on the charts. confidence: certain | assumption | unknown.",
+  "corrections": [
+    {
+      "key": "unit-2023-24",
+      "action": "set_unit", "filing": "S1239", "unit": "crores",
+      "years": ["2023-24"], "chart_years": ["2023-24"],
+      "confidence": "assumption",
+      "title": "2023-24 sales look 100 times too small",
+      "filed": "Revenue of 8.91 lakh and profit of 0.77 lakh (S1239).",
+      "did": "Read both figures as crore: revenue of ₹8.91 crore and profit of ₹0.77 crore.",
+      "why": "The years on either side show ₹6.38 crore and ₹11.25 crore. As filed, sales would have fallen 99% and then recovered completely within a year. The likeliest cause is the wrong unit, but only the company can confirm it."
+    },
+    {
+      "key": "missing-2020-21",
+      "action": "note",
+      "years": ["2020-21"], "chart_years": ["2020-21"],
+      "confidence": "unknown",
+      "title": "The 2020-21 accounts are missing",
+      "filed": "Nothing. The file has no accounts for this year.",
+      "did": "Left a gap in the charts. We did not estimate a figure.",
+      "why": "They may never have been filed, or may just be absent from this list. Any number here would be a guess."
+    },
+    {
+      "key": "loan-repaid-date",
+      "action": "date_unclear", "filing": "S1190",
+      "years": ["2019-20"], "chart_years": [],
+      "confidence": "unknown",
+      "title": "The loan was “repaid” before it was taken",
+      "filed": "A ₹1.2 crore loan registered on 20 January 2020 (S1102), but repaid on 30 June 2019 (S1190).",
+      "did": "Kept the repayment, but took it out of the timeline and marked its date as unclear.",
+      "why": "Both filings name the same lender and amount, so a wrong date is likely. The filing number falls between ones dated December 2022 and October 2023, which hints at the real date but does not prove it."
+    },
+    {
+      "key": "revised-2021-22",
+      "action": "superseded_by", "filing": "S1166", "by": "S1171",
+      "years": ["2021-22"], "chart_years": ["2021-22"],
+      "confidence": "certain",
+      "title": "2021-22 has two sets of accounts",
+      "filed": "First, revenue of ₹402.9 lakh and profit of ₹31.5 lakh (S1166). Seven weeks later, ₹412.9 lakh and ₹29.8 lakh (S1171).",
+      "did": "Used the second set.",
+      "why": "It is marked “Revised”, so it replaces the first. Sales went up by ₹10 lakh and profit came down by ₹1.7 lakh."
+    },
+    {
+      "key": "duplicate-2018-19",
+      "action": "drop_duplicate", "filing": "S1081",
+      "years": ["2018-19"], "chart_years": [],
+      "confidence": "certain",
+      "title": "The 2018-19 accounts are listed twice",
+      "filed": "S1081 appears twice, dated 29/10/2019 and 2019-10-29.",
+      "did": "Counted it once.",
+      "why": "The filing number, figures and day are the same. Only the way the date is written differs."
+    },
+    {
+      "key": "mixed-units",
+      "action": "note",
+      "years": [], "chart_years": [],
+      "confidence": "certain",
+      "title": "Amounts are written in three different units",
+      "filed": "Accounts in rupees for 2016-17, crore for 2022-23, and lakh for the rest.",
+      "did": "Converted everything to one unit before comparing years.",
+      "why": "Without this, 6.38 crore looks smaller than 96.4 lakh, when it is more than six times larger."
+    },
+    {
+      "key": "late-2019-20",
+      "action": "note",
+      "years": ["2019-20"], "chart_years": [],
+      "confidence": "unknown",
+      "title": "The 2019-20 accounts carry a late date",
+      "filed": "12 January 2021 (S1129). The first accounts for every other year in the file are dated October.",
+      "did": "Used the figures as filed and noted the date.",
+      "why": "They may simply have been late. But the filing number comes before two filings dated 2 December 2020, so the date itself could be wrong."
+    },
+    {
+      "key": "missing-returns",
+      "action": "note",
+      "years": ["2022-23"], "chart_years": [],
+      "confidence": "unknown",
+      "title": "Six yearly shareholder reports are missing",
+      "filed": "Annual returns for only 2016-17, 2017-18 and 2022-23.",
+      "did": "Reported the shareholder count only for those years.",
+      "why": "The count went from two to five somewhere in between. The file cannot tell us when, or who joined."
+    }
+  ]
+}
